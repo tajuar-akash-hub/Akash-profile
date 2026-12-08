@@ -1,23 +1,30 @@
-# SOURCE OF TRUTH - from current resume. Portfolio site still shows older projects - this file wins.
+# SOURCE OF TRUTH - titles, tech lines and bullets exactly as on the resume.
 projects:
   - name: BanglaGuard AI
-    subtitle: Bengali hate speech detection
-    description: >-
-      Fine-tuned BanglaBERT and XLM-R for Bengali hate speech detection at ~90%
-      accuracy, served with FastAPI and Docker, deployed on AWS EC2.
+    title: "BanglaGuard AI: Bengali Hate Speech Detection Using Transformers"
+    url: https://github.com/tajuar-akash-hub/BanglaGuard-AI-Bengali-Hate-Speech-Detection-Using-Transformers
+    tech: "Python, BanglaBERT, XLM-R, Tesseract OCR, Hugging Face, FastAPI, Streamlit, Docker, AWS EC2"
     tags: [BanglaBERT, XLM-R, FastAPI, Docker, AWS EC2]
+    bullets:
+      - Fine-tuned BanglaBERT and XLM-R models on Bengali text data collected via web scraping & Tesseract OCR, achieving strong classification performance (~90% accuracy).
+      - Built a FastAPI backend to serve the model as a REST API and a Streamlit frontend for interactive user access.
+      - Containerized the application with Docker and deployed it on AWS EC2 for scalable production use.
   - name: DocuMind AI
-    subtitle: RAG PDF knowledge assistant
-    description: >-
-      Retrieval-augmented PDF question-answering assistant built with LangChain,
-      FAISS vector search and Groq.
+    title: "DocuMind AI - Intelligent PDF Knowledge Assistant"
+    url: https://github.com/tajuar-akash-hub/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain
+    tech: "Python, FastAPI, LangChain, FAISS, Groq Llama-3.3-70B, Docker, AWS EC2"
     tags: [LangChain, FAISS, RAG, Groq]
+    bullets:
+      - Built a production-grade RAG-based PDF knowledge assistant with document ingestion, semantic retrieval, cited answers, and hallucination guardrails
   - name: AscendEd
-    subtitle: AI-powered education platform
-    description: >-
-      AI EdTech platform built with FastAPI, PostgreSQL with pgvector, Celery and Redis.
+    title: "AscendEd: AI-Powered EdTech Platform"
+    url: https://github.com/tajuar-akash-hub/AscendEd---AI-EdTech-Platform-with-Gamified-Learning/tree/main
+    tech: "FastAPI, LangChain, PostgreSQL, pgvector, Groq, Gemini, Celery, Redis, Docker"
     tags: [FastAPI, PostgreSQL, pgvector, Celery, Redis]
+    bullets:
+      - Built an AI-powered EdTech platform with RAG-based Q&A over videos and course books
+      - Implemented gamification with streaks, leagues, pair challenges, and AI-powered mock interviews
 publications:
   - title: "Effective Health Care Insurance Fraud Detection and Interpretation: Integrating Machine Learning, Deep Learning, Language Models, and Explainable AI"
-    status: Ongoing publication
-    authors: M. T. Akash, S. Alam, Y. Hasan
+    status: Ongoing
+    authors: M. T. Akash , S. Alam, Y. Hasan
