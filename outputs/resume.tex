@@ -1,56 +1,148 @@
-% GENERATED TEMPLATE - starter template. Replace with your Overleaf .tex source
-% (keep the placeholders) so the generated resume matches your exact design.
+% TEMPLATE built from Akash's real Overleaf source (modified_small_cv.tex).
+% Design, preamble and spacing are his - only the content comes from data/*.yaml.
+% Do not edit outputs/resume.tex; edit data/ and re-run scripts/build.py.
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=0.6in]{geometry}
-\usepackage{hyperref,enumitem}
+\usepackage[margin=0.4in]{geometry}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{tabularx}
+
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\renewcommand{\familydefault}{\rmdefault}
+
+\definecolor{primary}{RGB}{0, 77, 153}
+\definecolor{secondary}{RGB}{102, 102, 102}
+\definecolor{accent}{RGB}{68, 68, 68}
+
+\titleformat{\section}
+{\small\bfseries\color{accent}}
+{}{0em}
+{}[\titlerule]
+
+\titlespacing*{\section}{0pt}{0.15em}{0.08em}
+
+\titleformat{\subsection}
+{\small\bfseries}
+{}{0em}
+{}
+
+\titlespacing*{\subsection}{0pt}{0.12em}{0.08em}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary
+}
+
+\pagestyle{empty}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.08em}
+
+\setlist{itemsep=0.05em, parsep=0em, topsep=0.05em}
+
 \begin{document}
+
 \begin{center}
-{\LARGE \textbf{ Mahir Tajuar Akash }}\\
-Machine Learning Engineer\\
-tajuar.akash@gmail.com | +8801905293360 | Cumilla, Bangladesh\\
-\href{ https://tajuar-akash-portfolio.netlify.app }{Portfolio} | \href{ https://github.com/tajuar-akash-hub }{GitHub} | \href{ https://linkedin.com/in/mahir-tajuar-akash }{LinkedIn} | \href{ https://leetcode.com/u/tajuar_akash/ }{LeetCode}
+    {\Large\bfseries Mahir Tajuar Akash }\\
+    {\normalsize Machine Learning Engineer }\\
+    {\small \href{mailto:tajuar.akash@gmail.com }{ tajuar.akash@gmail.com } | +8801905293360 | Cumilla, Bangladesh }\\
+    {\small \href{ https://tajuar-akash-portfolio.netlify.app }{Portfolio} | \href{ https://github.com/tajuar-akash-hub }{Github} | \href{ https://linkedin.com/in/mahir-tajuar-akash }{LinkedIn} | \href{ https://leetcode.com/u/tajuar_akash/ }{LeetCode}}
 \end{center}
-\section*{SKILLS}
-\textbf{ Programming }: C, C++, Python, SQL\\
-\textbf{ Machine Learning }: Linear Regression, Logistic Regression, Gradient Descent, Decision Trees, Random Forest, SVM, KNN, Naive Bayes, K-Means, PCA, Ensemble Learning, scikit-learn\\
-\textbf{ Deep Learning }: ANN, CNN, RNN / LSTM / GRU, Transformers, Transfer Learning, TensorFlow / Keras, PyTorch\\
-\textbf{ NLP & GenAI }: NLP, LangChain, RAG, FAISS / pgvector, BanglaBERT / XLM-R, Hugging Face, Pandas / NumPy\\
-\textbf{ Web Technologies }: FastAPI, Django, Streamlit, Selenium\\
-\textbf{ MLOps & Cloud }: Docker, DVC, MLflow, CI/CD, AWS, Celery / Redis, PostgreSQL\\
-\section*{EXPERIENCE}
-\textbf{ Machine Learning Engineer } | Poridhi.io \hfill Aug 2026 - Present
-\begin{itemize}[leftmargin=*]
-\item Developed hands-on MLOps, AIOps, and DataOps solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure
-\item Built and deployed containerized ML services using Docker and cloud infrastructure
-\item Worked with ML lifecycle automation, monitoring, and reproducible ML workflows
+
+\vspace{-1em}
+
+\section{SKILLS}
+\vspace{0.1em}
+{\small
+\textbf{ Programming:} C, C++, Python, SQL\\
+\textbf{ Machine Learning:} Linear Regression, Logistic Regression, Gradient Descent, Decision Trees, Random Forest, SVM, KNN, Naive Bayes, K-Means, PCA, Ensemble Learning\\
+\textbf{ Deep Learning:} ANN, CNN, RNN, LSTM, GRU, Transformers, Transfer Learning\\
+\textbf{ Frameworks/Libraries:} Scikit-learn, TensorFlow, Keras, PyTorch, Pandas, NumPy, NLP\\
+\textbf{ Web Technologies:} FastAPI, Django, Streamlit, Selenium\\
+\textbf{ MLOps \& Cloud:} Docker, DVC, MLflow, CI/CD, AWS\\
+}
+
+\vspace{0.1em}
+
+\section{EXPERIENCE}
+\vspace{0.2em}
+\subsection{ Machine Learning Engineer  | Poridhi.io
+\hfill August 2026 - Present }
+\begin{itemize}[leftmargin=1em]
+    \item {\small Developed hands-on MLOps, AIOps, and DataOps solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure. Built and deployed containerized ML services using Docker and cloud infrastructure. Worked with ML lifecycle automation, monitoring, and reproducible ML workflows }
 \end{itemize}
-\textbf{ AI/ML Engineer and Mentor / Project Coordinator } | Phitron, Programming Hero Limited \hfill Nov 2025 - Aug 2026
-\begin{itemize}[leftmargin=*]
-\item Teaching and conducting hands-on project sessions on Machine Learning, Deep Learning, and NLP
-\item Coordinating learner projects and guiding end-to-end ML workflows
-\item Leading sessions on Automation, MLOps, and AI Engineering topics
+\vspace{0.1em}
+\subsection{ AI/ML Engineer and Mentor | Project Co-ordinator  | Phitron, Programming hero Limited
+\hfill November 2025 - August 2026 }
+\begin{itemize}[leftmargin=1em]
+    \item {\small Designed and delivered Machine Learning, Deep Learning, and NLP training while mentoring students on AI/ML projects and conducting sessions on MLOps, automation, and AI engineering. }
 \end{itemize}
-\textbf{ Intern, Outbound Team } | Qtec Solution Limited \hfill Aug 2025 - Oct 2025
-\begin{itemize}[leftmargin=*]
-\item Collaborating with technical teams to align business requirements with ML solutions
+\vspace{0.1em}
+\subsection{ Intern, Outbound team  | Qtec Solution Limited
+\hfill August 2025 - October 2025 }
+\begin{itemize}[leftmargin=1em]
+    \item {\small Collaborating with technical teams to align business requirements with ML solutions }
 \end{itemize}
-\section*{PROJECTS}
-\textbf{ BanglaGuard AI } - Bengali hate speech detection\\
-Tech: BanglaBERT, XLM-R, FastAPI, Docker, AWS EC2\\
-Fine-tuned BanglaBERT and XLM-R for Bengali hate speech detection at ~90% accuracy, served with FastAPI and Docker, deployed on AWS EC2.\\
-\textbf{ DocuMind AI } - RAG PDF knowledge assistant\\
-Tech: LangChain, FAISS, RAG, Groq\\
-Retrieval-augmented PDF question-answering assistant built with LangChain, FAISS vector search and Groq.\\
-\textbf{ AscendEd } - AI-powered education platform\\
-Tech: FastAPI, PostgreSQL, pgvector, Celery, Redis\\
-AI EdTech platform built with FastAPI, PostgreSQL with pgvector, Celery and Redis.\\
-\section*{EDUCATION}
-\textbf{ BSc in Computer Science & Engineering } | CCN University of Science and Technology \hfill 2022 - 2026
-\section*{ACHIEVEMENTS \& ACTIVITIES}
-\begin{itemize}[leftmargin=*]
-\item Problem Setter & Judge, MU CSE FEST 2026 (2026)\item 2nd Runner-up, Programming Hero AI Hackathon 2026 (2026)\item Champion, Comilla University IT Society Data Hackathon 2024 (2024)\item Participant, NASA Space Apps Challenge 2025 (2025)\item Participant, Brain Station 23 Hackathon 2025 - Intent-based E-commerce Search Engine (2025)\item Founding President, CCN-UST Computer Club - led a team of 8, organizing technical workshops\item Campus Ambassador, Phitron - organized workshops and professional development programs\item 3rd Runner-up, AUAP English Debate Competition, Philippines\item Participant, 2nd International Workshop on Computational Linguistics and Bangla Language Processing (CLBLP), CUET, Jan 2023 (2023)\item Participant, IUPC, Bangladesh Army International University of Science and Technology (BAIUST)\end{itemize}
-\section*{PUBLICATIONS}
-Effective Health Care Insurance Fraud Detection and Interpretation: Integrating Machine Learning, Deep Learning, Language Models, and Explainable AI (Ongoing publication) - M. T. Akash, S. Alam, Y. Hasan\\
-\section*{LANGUAGES}
-Bengali - Native | English - Professional Working Proficiency
+\vspace{0.1em}
+\vspace{0.2em}
+
+\section{PROJECTS}
+\subsection{ BanglaGuard AI: Bengali Hate Speech Detection Using Transformers \hfill \href{ https://github.com/tajuar-akash-hub/BanglaGuard-AI-Bengali-Hate-Speech-Detection-Using-Transformers }{Github}}
+{\small \textbf{Tech:} Python, BanglaBERT, XLM-R, Tesseract OCR, Hugging Face, FastAPI, Streamlit, Docker, AWS EC2 }
+\begin{itemize}[leftmargin=1em]
+    \item {\small Fine-tuned BanglaBERT and XLM-R models on Bengali text data collected via web scraping \& Tesseract OCR, achieving strong classification performance (\textasciitilde{}90\% accuracy). }
+    \item {\small Built a FastAPI backend to serve the model as a REST API and a Streamlit frontend for interactive user access. }
+    \item {\small Containerized the application with Docker and deployed it on AWS EC2 for scalable production use. }
+\end{itemize}
+\vspace{0.1em}
+\subsection{ DocuMind AI - Intelligent PDF Knowledge Assistant \hfill \href{ https://github.com/tajuar-akash-hub/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain }{Github}}
+{\small \textbf{Tech:} Python, FastAPI, LangChain, FAISS, Groq Llama-3.3-70B, Docker, AWS EC2 }
+\begin{itemize}[leftmargin=1em]
+    \item {\small Built a production-grade RAG-based PDF knowledge assistant with document ingestion, semantic retrieval, cited answers, and hallucination guardrails }
+\end{itemize}
+\vspace{0.1em}
+\subsection{ AscendEd: AI-Powered EdTech Platform \hfill \href{ https://github.com/tajuar-akash-hub/AscendEd---AI-EdTech-Platform-with-Gamified-Learning/tree/main }{Github}}
+{\small \textbf{Tech:} FastAPI, LangChain, PostgreSQL, pgvector, Groq, Gemini, Celery, Redis, Docker }
+\begin{itemize}[leftmargin=1em]
+    \item {\small Built an AI-powered EdTech platform with RAG-based Q\&A over videos and course books }
+    \item {\small Implemented gamification with streaks, leagues, pair challenges, and AI-powered mock interviews }
+\end{itemize}
+\vspace{0.1em}
+\vspace{0.2em}
+
+\section{EDUCATION}
+\vspace{0.1em}
+{\small \textbf{ BSc in Computer Science \& Engineering } | CCN University of Science and Technology \hfill 2022 - 2026 }
+
+\vspace{0.2em}
+
+\section{ACHIEVEMENTS \& ACTIVITIES}
+\vspace{0.2em}
+\begin{itemize}[leftmargin=1em]
+    \item {\small \textbf{ Champion,} Comilla University IT Society Data Hackathon 2024 }
+    \item {\small \textbf{ 2nd Runner-Up,} Programming Hero AI Hackathon 2026 }
+    \item {\small \textbf{ Participant,} Brain Station 23 Hackathon 2025 (Intent-based E-commerce Search Engine) }
+    \item {\small \textbf{ Participant,} 2nd International Workshop on Computational Linguistics and Bangla Language Processing, Chittagong University of Engineering \& Technology (CUET), Jan 2023 }
+    \item {\small \textbf{ Participant,} IUPC, Bangladesh Army International University of Science and Technology (BAIUST) }
+    \item {\small \textbf{ Participant,} NASA Space Apps Challenge 2025 }
+    \item {\small \textbf{ Founding President,} CCN-UST Computer Club -- Led a team of 8 members and organized technical workshops }
+    \item {\small \textbf{ 3rd Runner-up,} AUAP English Debate Competition, Philippines }
+    \item {\small \textbf{ Problem Setter \& Judge,} MU CSE FEST 2026 }
+\end{itemize}
+
+\vspace{0.1em}
+
+\section{PUBLICATIONS}
+\vspace{0.1em}
+{\small Effective Health Care Insurance Fraud Detection and Interpretation: Integrating Machine Learning, Deep Learning, Language Models, and Explainable AI \textit{(Ongoing)} – M. T. Akash , S. Alam, Y. Hasan }
+
+\vspace{0.3em}
+
 \end{document}
