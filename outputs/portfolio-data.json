@@ -38,26 +38,25 @@
       "Naive Bayes",
       "K-Means",
       "PCA",
-      "Ensemble Learning",
-      "scikit-learn"
+      "Ensemble Learning"
     ],
     "Deep Learning": [
       "ANN",
       "CNN",
-      "RNN / LSTM / GRU",
+      "RNN",
+      "LSTM",
+      "GRU",
       "Transformers",
-      "Transfer Learning",
-      "TensorFlow / Keras",
-      "PyTorch"
+      "Transfer Learning"
     ],
-    "NLP & GenAI": [
-      "NLP",
-      "LangChain",
-      "RAG",
-      "FAISS / pgvector",
-      "BanglaBERT / XLM-R",
-      "Hugging Face",
-      "Pandas / NumPy"
+    "Frameworks/Libraries": [
+      "Scikit-learn",
+      "TensorFlow",
+      "Keras",
+      "PyTorch",
+      "Pandas",
+      "NumPy",
+      "NLP"
     ],
     "Web Technologies": [
       "FastAPI",
@@ -70,38 +69,32 @@
       "DVC",
       "MLflow",
       "CI/CD",
-      "AWS",
-      "Celery / Redis",
-      "PostgreSQL"
+      "AWS"
     ]
   },
   "experience": [
     {
       "role": "Machine Learning Engineer",
       "org": "Poridhi.io",
-      "period": "Aug 2026 - Present",
+      "period": "August 2026 - Present",
       "location": "Bangladesh",
       "bullets": [
-        "Developed hands-on MLOps, AIOps, and DataOps solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure",
-        "Built and deployed containerized ML services using Docker and cloud infrastructure",
-        "Worked with ML lifecycle automation, monitoring, and reproducible ML workflows"
+        "Developed hands-on MLOps, AIOps, and DataOps solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure. Built and deployed containerized ML services using Docker and cloud infrastructure. Worked with ML lifecycle automation, monitoring, and reproducible ML workflows"
       ]
     },
     {
-      "role": "AI/ML Engineer and Mentor / Project Coordinator",
-      "org": "Phitron, Programming Hero Limited",
-      "period": "Nov 2025 - Aug 2026",
+      "role": "AI/ML Engineer and Mentor | Project Co-ordinator",
+      "org": "Phitron, Programming hero Limited",
+      "period": "November 2025 - August 2026",
       "location": "Dhaka, BD",
       "bullets": [
-        "Teaching and conducting hands-on project sessions on Machine Learning, Deep Learning, and NLP",
-        "Coordinating learner projects and guiding end-to-end ML workflows",
-        "Leading sessions on Automation, MLOps, and AI Engineering topics"
+        "Designed and delivered Machine Learning, Deep Learning, and NLP training while mentoring students on AI/ML projects and conducting sessions on MLOps, automation, and AI engineering."
       ]
     },
     {
-      "role": "Intern, Outbound Team",
+      "role": "Intern, Outbound team",
       "org": "Qtec Solution Limited",
-      "period": "Aug 2025 - Oct 2025",
+      "period": "August 2025 - October 2025",
       "location": "Dhaka, BD",
       "bullets": [
         "Collaborating with technical teams to align business requirements with ML solutions"
@@ -111,62 +104,87 @@
   "projects": [
     {
       "name": "BanglaGuard AI",
-      "subtitle": "Bengali hate speech detection",
-      "description": "Fine-tuned BanglaBERT and XLM-R for Bengali hate speech detection at ~90% accuracy, served with FastAPI and Docker, deployed on AWS EC2.",
+      "title": "BanglaGuard AI: Bengali Hate Speech Detection Using Transformers",
+      "url": "https://github.com/tajuar-akash-hub/BanglaGuard-AI-Bengali-Hate-Speech-Detection-Using-Transformers",
+      "tech": "Python, BanglaBERT, XLM-R, Tesseract OCR, Hugging Face, FastAPI, Streamlit, Docker, AWS EC2",
       "tags": [
         "BanglaBERT",
         "XLM-R",
         "FastAPI",
         "Docker",
         "AWS EC2"
+      ],
+      "bullets": [
+        "Fine-tuned BanglaBERT and XLM-R models on Bengali text data collected via web scraping & Tesseract OCR, achieving strong classification performance (~90% accuracy).",
+        "Built a FastAPI backend to serve the model as a REST API and a Streamlit frontend for interactive user access.",
+        "Containerized the application with Docker and deployed it on AWS EC2 for scalable production use."
       ]
     },
     {
       "name": "DocuMind AI",
-      "subtitle": "RAG PDF knowledge assistant",
-      "description": "Retrieval-augmented PDF question-answering assistant built with LangChain, FAISS vector search and Groq.",
+      "title": "DocuMind AI - Intelligent PDF Knowledge Assistant",
+      "url": "https://github.com/tajuar-akash-hub/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain",
+      "tech": "Python, FastAPI, LangChain, FAISS, Groq Llama-3.3-70B, Docker, AWS EC2",
       "tags": [
         "LangChain",
         "FAISS",
         "RAG",
         "Groq"
+      ],
+      "bullets": [
+        "Built a production-grade RAG-based PDF knowledge assistant with document ingestion, semantic retrieval, cited answers, and hallucination guardrails"
       ]
     },
     {
       "name": "AscendEd",
-      "subtitle": "AI-powered education platform",
-      "description": "AI EdTech platform built with FastAPI, PostgreSQL with pgvector, Celery and Redis.",
+      "title": "AscendEd: AI-Powered EdTech Platform",
+      "url": "https://github.com/tajuar-akash-hub/AscendEd---AI-EdTech-Platform-with-Gamified-Learning/tree/main",
+      "tech": "FastAPI, LangChain, PostgreSQL, pgvector, Groq, Gemini, Celery, Redis, Docker",
       "tags": [
         "FastAPI",
         "PostgreSQL",
         "pgvector",
         "Celery",
         "Redis"
+      ],
+      "bullets": [
+        "Built an AI-powered EdTech platform with RAG-based Q&A over videos and course books",
+        "Implemented gamification with streaks, leagues, pair challenges, and AI-powered mock interviews"
       ]
     }
   ],
   "publications": [
     {
       "title": "Effective Health Care Insurance Fraud Detection and Interpretation: Integrating Machine Learning, Deep Learning, Language Models, and Explainable AI",
-      "status": "Ongoing publication",
-      "authors": "M. T. Akash, S. Alam, Y. Hasan"
+      "status": "Ongoing",
+      "authors": "M. T. Akash , S. Alam, Y. Hasan"
     }
   ],
   "achievements": [
     {
-      "title": "Problem Setter & Judge",
-      "detail": "MU CSE FEST 2026",
-      "year": 2026
+      "title": "Champion",
+      "detail": "Comilla University IT Society Data Hackathon 2024",
+      "year": 2024
     },
     {
-      "title": "2nd Runner-up",
+      "title": "2nd Runner-Up",
       "detail": "Programming Hero AI Hackathon 2026",
       "year": 2026
     },
     {
-      "title": "Champion",
-      "detail": "Comilla University IT Society Data Hackathon 2024",
-      "year": 2024
+      "title": "Participant",
+      "detail": "Brain Station 23 Hackathon 2025 (Intent-based E-commerce Search Engine)",
+      "year": 2025
+    },
+    {
+      "title": "Participant",
+      "detail": "2nd International Workshop on Computational Linguistics and Bangla Language Processing, Chittagong University of Engineering & Technology (CUET), Jan 2023",
+      "year": 2023
+    },
+    {
+      "title": "Participant",
+      "detail": "IUPC, Bangladesh Army International University of Science and Technology (BAIUST)",
+      "year": null
     },
     {
       "title": "Participant",
@@ -174,18 +192,8 @@
       "year": 2025
     },
     {
-      "title": "Participant",
-      "detail": "Brain Station 23 Hackathon 2025 - Intent-based E-commerce Search Engine",
-      "year": 2025
-    },
-    {
       "title": "Founding President",
-      "detail": "CCN-UST Computer Club - led a team of 8, organizing technical workshops",
-      "year": null
-    },
-    {
-      "title": "Campus Ambassador",
-      "detail": "Phitron - organized workshops and professional development programs",
+      "detail": "CCN-UST Computer Club -- Led a team of 8 members and organized technical workshops",
       "year": null
     },
     {
@@ -194,14 +202,9 @@
       "year": null
     },
     {
-      "title": "Participant",
-      "detail": "2nd International Workshop on Computational Linguistics and Bangla Language Processing (CLBLP), CUET, Jan 2023",
-      "year": 2023
-    },
-    {
-      "title": "Participant",
-      "detail": "IUPC, Bangladesh Army International University of Science and Technology (BAIUST)",
-      "year": null
+      "title": "Problem Setter & Judge",
+      "detail": "MU CSE FEST 2026",
+      "year": 2026
     }
   ],
   "education": [
