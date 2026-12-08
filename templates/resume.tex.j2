@@ -1,48 +1,124 @@
-% GENERATED TEMPLATE - starter template. Replace with your Overleaf .tex source
-% (keep the placeholders) so the generated resume matches your exact design.
+% TEMPLATE built from Akash's real Overleaf source (modified_small_cv.tex).
+% Design, preamble and spacing are his - only the content comes from data/*.yaml.
+% Do not edit outputs/resume.tex; edit data/ and re-run scripts/build.py.
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=0.6in]{geometry}
-\usepackage{hyperref,enumitem}
+\usepackage[margin=0.4in]{geometry}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{tabularx}
+
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\renewcommand{\familydefault}{\rmdefault}
+
+\definecolor{primary}{RGB}{0, 77, 153}
+\definecolor{secondary}{RGB}{102, 102, 102}
+\definecolor{accent}{RGB}{68, 68, 68}
+
+\titleformat{\section}
+{\small\bfseries\color{accent}}
+{}{0em}
+{}[\titlerule]
+
+\titlespacing*{\section}{0pt}{0.15em}{0.08em}
+
+\titleformat{\subsection}
+{\small\bfseries}
+{}{0em}
+{}
+
+\titlespacing*{\subsection}{0pt}{0.12em}{0.08em}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary
+}
+
+\pagestyle{empty}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.08em}
+
+\setlist{itemsep=0.05em, parsep=0em, topsep=0.05em}
+
 \begin{document}
+
 \begin{center}
-{\LARGE \textbf{ {{ profile.name }} }}\\
-{{ profile.title }}\\
-{{ profile.email }} | {{ profile.phone_international }} | {{ profile.location }}\\
-\href{ {{ profile.links.portfolio }} }{Portfolio} | \href{ {{ profile.links.github }} }{GitHub} | \href{ {{ profile.links.linkedin }} }{LinkedIn} | \href{ {{ profile.links.leetcode }} }{LeetCode}
+    {\Large\bfseries {{ profile.name }} }\\
+    {\normalsize {{ profile.title }} }\\
+    {\small \href{mailto:{{ profile.email }} }{ {{ profile.email }} } | {{ profile.phone_international }} | {{ profile.location }} }\\
+    {\small \href{ {{ profile.links.portfolio }} }{Portfolio} | \href{ {{ profile.links.github }} }{Github} | \href{ {{ profile.links.linkedin }} }{LinkedIn} | \href{ {{ profile.links.leetcode }} }{LeetCode}}
 \end{center}
-\section*{SKILLS}
+
+\vspace{-1em}
+
+\section{SKILLS}
+\vspace{0.1em}
+{\small
 {% for cat, items in skills.items() %}
-\textbf{ {{ cat }} }: {{ items | join(', ') }}\\
+\textbf{ {{ cat | tex }}:} {{ items | join(', ') | tex }}\\
 {% endfor %}
-\section*{EXPERIENCE}
+}
+
+\vspace{0.1em}
+
+\section{EXPERIENCE}
+\vspace{0.2em}
 {% for e in experience %}
-\textbf{ {{ e.role }} } | {{ e.org }} \hfill {{ e.period }}
-\begin{itemize}[leftmargin=*]
+\subsection{ {{ e.role | tex }}  | {{ e.org | tex }}
+\hfill {{ e.period | tex }} }
+\begin{itemize}[leftmargin=1em]
 {% for b in e.bullets %}
-\item {{ b }}
+    \item {\small {{ b | tex }} }
 {% endfor %}
 \end{itemize}
+\vspace{0.1em}
 {% endfor %}
-\section*{PROJECTS}
+\vspace{0.2em}
+
+\section{PROJECTS}
 {% for p in projects %}
-\textbf{ {{ p.name }} } - {{ p.subtitle }}\\
-Tech: {{ p.tags | join(', ') }}\\
-{{ p.description }}\\
-{% endfor %}
-\section*{EDUCATION}
-{% for ed in education %}
-\textbf{ {{ ed.degree }} } | {{ ed.institution }} \hfill {{ ed.period }}
-{% endfor %}
-\section*{ACHIEVEMENTS \& ACTIVITIES}
-\begin{itemize}[leftmargin=*]
-{% for a in achievements %}
-\item {{ a.title }}, {{ a.detail }}{% if a.year %} ({{ a.year }}){% endif %}
+\subsection{ {{ p.title | tex }} \hfill \href{ {{ p.url }} }{Github}}
+{\small \textbf{Tech:} {{ p.tech | tex }} }
+\begin{itemize}[leftmargin=1em]
+{% for b in p.bullets %}
+    \item {\small {{ b | tex }} }
 {% endfor %}
 \end{itemize}
-\section*{PUBLICATIONS}
-{% for pub in publications %}
-{{ pub.title }} ({{ pub.status }}) - {{ pub.authors }}\\
+\vspace{0.1em}
 {% endfor %}
-\section*{LANGUAGES}
-{{ profile.languages | join(' | ') }}
+\vspace{0.2em}
+
+\section{EDUCATION}
+\vspace{0.1em}
+{% for ed in education %}
+{\small \textbf{ {{ ed.degree | tex }} } | {{ ed.institution | tex }} \hfill {{ ed.period | tex }} }
+{% endfor %}
+
+\vspace{0.2em}
+
+\section{ACHIEVEMENTS \& ACTIVITIES}
+\vspace{0.2em}
+\begin{itemize}[leftmargin=1em]
+{% for a in achievements %}
+    \item {\small \textbf{ {{ a.title | tex }},} {{ a.detail | tex }} }
+{% endfor %}
+\end{itemize}
+
+\vspace{0.1em}
+
+\section{PUBLICATIONS}
+\vspace{0.1em}
+{% for pub in publications %}
+{\small {{ pub.title | tex }} \textit{({{ pub.status | tex }})} – {{ pub.authors | tex }} }
+{% endfor %}
+
+\vspace{0.3em}
+
 \end{document}
