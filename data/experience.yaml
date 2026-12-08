@@ -1,0 +1,24 @@
+# SOURCE OF TRUTH - newest first. Dates/content from resume_updated.pdf (Dec 2026)
+experience:
+  - role: Machine Learning Engineer
+    org: Poridhi.io
+    period: Aug 2026 - Present
+    location: Bangladesh
+    bullets:
+      - Developed hands-on MLOps, AIOps, and DataOps solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure
+      - Built and deployed containerized ML services using Docker and cloud infrastructure
+      - Worked with ML lifecycle automation, monitoring, and reproducible ML workflows
+  - role: AI/ML Engineer and Mentor / Project Coordinator
+    org: Phitron, Programming Hero Limited
+    period: Nov 2025 - Aug 2026
+    location: Dhaka, BD
+    bullets:
+      - Teaching and conducting hands-on project sessions on Machine Learning, Deep Learning, and NLP
+      - Coordinating learner projects and guiding end-to-end ML workflows
+      - Leading sessions on Automation, MLOps, and AI Engineering topics
+  - role: Intern, Outbound Team
+    org: Qtec Solution Limited
+    period: Aug 2025 - Oct 2025
+    location: Dhaka, BD
+    bullets:
+      - Collaborating with technical teams to align business requirements with ML solutions
