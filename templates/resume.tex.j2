@@ -1,0 +1,48 @@
+% GENERATED TEMPLATE - starter template. Replace with your Overleaf .tex source
+% (keep the placeholders) so the generated resume matches your exact design.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.6in]{geometry}
+\usepackage{hyperref,enumitem}
+\begin{document}
+\begin{center}
+{\LARGE \textbf{ {{ profile.name }} }}\\
+{{ profile.title }}\\
+{{ profile.email }} | {{ profile.phone_international }} | {{ profile.location }}\\
+\href{ {{ profile.links.portfolio }} }{Portfolio} | \href{ {{ profile.links.github }} }{GitHub} | \href{ {{ profile.links.linkedin }} }{LinkedIn} | \href{ {{ profile.links.leetcode }} }{LeetCode}
+\end{center}
+\section*{SKILLS}
+{% for cat, items in skills.items() %}
+\textbf{ {{ cat }} }: {{ items | join(', ') }}\\
+{% endfor %}
+\section*{EXPERIENCE}
+{% for e in experience %}
+\textbf{ {{ e.role }} } | {{ e.org }} \hfill {{ e.period }}
+\begin{itemize}[leftmargin=*]
+{% for b in e.bullets %}
+\item {{ b }}
+{% endfor %}
+\end{itemize}
+{% endfor %}
+\section*{PROJECTS}
+{% for p in projects %}
+\textbf{ {{ p.name }} } - {{ p.subtitle }}\\
+Tech: {{ p.tags | join(', ') }}\\
+{{ p.description }}\\
+{% endfor %}
+\section*{EDUCATION}
+{% for ed in education %}
+\textbf{ {{ ed.degree }} } | {{ ed.institution }} \hfill {{ ed.period }}
+{% endfor %}
+\section*{ACHIEVEMENTS \& ACTIVITIES}
+\begin{itemize}[leftmargin=*]
+{% for a in achievements %}
+\item {{ a.title }}, {{ a.detail }}{% if a.year %} ({{ a.year }}){% endif %}
+{% endfor %}
+\end{itemize}
+\section*{PUBLICATIONS}
+{% for pub in publications %}
+{{ pub.title }} ({{ pub.status }}) - {{ pub.authors }}\\
+{% endfor %}
+\section*{LANGUAGES}
+{{ profile.languages | join(' | ') }}
+\end{document}
