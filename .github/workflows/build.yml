@@ -1,0 +1,32 @@
+name: Build profile outputs
+on:
+  push:
+    paths: ["data/**", "templates/**", "scripts/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml jinja2
+      - run: python3 scripts/build.py
+      - name: Compile resume and enforce exactly 1 page
+        uses: xu-cheng/latex-action@v3
+        with: { root_file: resume.tex, working_directory: outputs }
+      - name: Check page count
+        run: |
+          pip install -q pymupdf
+          python3 -c "import fitz,sys; n=fitz.open('outputs/resume.pdf').page_count; print('pages:',n); sys.exit(0 if n==1 else 1)"
+      - name: Commit generated outputs
+        run: |
+          git config user.name "profile-bot"; git config user.email "actions@github.com"
+          git add outputs/
+          git diff --cached --quiet || git commit -m "chore: regenerate profile outputs"
+          git push
+      - name: Trigger Netlify portfolio redeploy (optional)
+        if: ${{ secrets.NETLIFY_BUILD_HOOK != '' }}
+        run: curl -s -X POST "${{ secrets.NETLIFY_BUILD_HOOK }}" > /dev/null
