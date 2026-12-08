@@ -1,0 +1,22 @@
+# SOURCE OF TRUTH - edit this file, everything else is generated
+name: Mahir Tajuar Akash
+first_name: Mahir Tajuar
+last_name: Akash
+title: Machine Learning Engineer
+location: Cumilla, Bangladesh   # NOTE: portfolio site says Dhaka - confirm which to use everywhere
+email: tajuar.akash@gmail.com
+phone_local: "01905293360"
+phone_international: "+8801905293360"
+links:
+  portfolio: https://tajuar-akash-portfolio.netlify.app
+  github: https://github.com/tajuar-akash-hub
+  linkedin: https://linkedin.com/in/mahir-tajuar-akash
+  leetcode: https://leetcode.com/u/tajuar_akash/
+summary: >-
+  Machine Learning Engineer at Poridhi.io building MLOps and AI solutions and
+  deploying ML services. Previously an ML engineer and mentor at Phitron
+  (Programming Hero). Builds RAG systems, fine-tunes transformers for Bengali
+  NLP, and deploys with Docker and AWS.
+languages:
+  - Bengali - Native
+  - English - Professional Working Proficiency
