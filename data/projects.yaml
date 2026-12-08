@@ -1,0 +1,23 @@
+# SOURCE OF TRUTH - from current resume. Portfolio site still shows older projects - this file wins.
+projects:
+  - name: BanglaGuard AI
+    subtitle: Bengali hate speech detection
+    description: >-
+      Fine-tuned BanglaBERT and XLM-R for Bengali hate speech detection at ~90%
+      accuracy, served with FastAPI and Docker, deployed on AWS EC2.
+    tags: [BanglaBERT, XLM-R, FastAPI, Docker, AWS EC2]
+  - name: DocuMind AI
+    subtitle: RAG PDF knowledge assistant
+    description: >-
+      Retrieval-augmented PDF question-answering assistant built with LangChain,
+      FAISS vector search and Groq.
+    tags: [LangChain, FAISS, RAG, Groq]
+  - name: AscendEd
+    subtitle: AI-powered education platform
+    description: >-
+      AI EdTech platform built with FastAPI, PostgreSQL with pgvector, Celery and Redis.
+    tags: [FastAPI, PostgreSQL, pgvector, Celery, Redis]
+publications:
+  - title: "Effective Health Care Insurance Fraud Detection and Interpretation: Integrating Machine Learning, Deep Learning, Language Models, and Explainable AI"
+    status: Ongoing publication
+    authors: M. T. Akash, S. Alam, Y. Hasan
