@@ -1,24 +1,20 @@
-# SOURCE OF TRUTH - newest first. Dates/content from resume_updated.pdf (Dec 2026)
+# SOURCE OF TRUTH - newest first, wording exactly as on the resume.
 experience:
   - role: Machine Learning Engineer
     org: Poridhi.io
-    period: Aug 2026 - Present
+    period: August 2026 - Present
     location: Bangladesh
     bullets:
-      - Developed hands-on MLOps, AIOps, and DataOps solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure
-      - Built and deployed containerized ML services using Docker and cloud infrastructure
-      - Worked with ML lifecycle automation, monitoring, and reproducible ML workflows
-  - role: AI/ML Engineer and Mentor / Project Coordinator
-    org: Phitron, Programming Hero Limited
-    period: Nov 2025 - Aug 2026
+      - Developed hands-on MLOps, AIOps, and DataOps solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure. Built and deployed containerized ML services using Docker and cloud infrastructure. Worked with ML lifecycle automation, monitoring, and reproducible ML workflows
+  - role: AI/ML Engineer and Mentor | Project Co-ordinator
+    org: Phitron, Programming hero Limited
+    period: November 2025 - August 2026
     location: Dhaka, BD
     bullets:
-      - Teaching and conducting hands-on project sessions on Machine Learning, Deep Learning, and NLP
-      - Coordinating learner projects and guiding end-to-end ML workflows
-      - Leading sessions on Automation, MLOps, and AI Engineering topics
-  - role: Intern, Outbound Team
+      - Designed and delivered Machine Learning, Deep Learning, and NLP training while mentoring students on AI/ML projects and conducting sessions on MLOps, automation, and AI engineering.
+  - role: Intern, Outbound team
     org: Qtec Solution Limited
-    period: Aug 2025 - Oct 2025
+    period: August 2025 - October 2025
     location: Dhaka, BD
     bullets:
       - Collaborating with technical teams to align business requirements with ML solutions
