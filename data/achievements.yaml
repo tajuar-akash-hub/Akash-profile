@@ -1,33 +1,29 @@
-# SOURCE OF TRUTH - add ONE entry here for a new achievement.
-# Merged from current resume + portfolio site (Dec 2026).
+# SOURCE OF TRUTH - in the order they appear on the resume.
 achievements:
-  - title: Problem Setter & Judge
-    detail: MU CSE FEST 2026
-    year: 2026
-  - title: 2nd Runner-up
-    detail: Programming Hero AI Hackathon 2026
-    year: 2026
   - title: Champion
     detail: Comilla University IT Society Data Hackathon 2024
     year: 2024
+  - title: 2nd Runner-Up
+    detail: Programming Hero AI Hackathon 2026
+    year: 2026
   - title: Participant
-    detail: NASA Space Apps Challenge 2025
+    detail: Brain Station 23 Hackathon 2025 (Intent-based E-commerce Search Engine)
     year: 2025
   - title: Participant
-    detail: Brain Station 23 Hackathon 2025 - Intent-based E-commerce Search Engine
-    year: 2025
-  - title: Founding President
-    detail: CCN-UST Computer Club - led a team of 8, organizing technical workshops
-    year: null
-  - title: Campus Ambassador
-    detail: Phitron - organized workshops and professional development programs
-    year: null
-  - title: 3rd Runner-up
-    detail: AUAP English Debate Competition, Philippines
-    year: null
-  - title: Participant
-    detail: 2nd International Workshop on Computational Linguistics and Bangla Language Processing (CLBLP), CUET, Jan 2023
+    detail: 2nd International Workshop on Computational Linguistics and Bangla Language Processing, Chittagong University of Engineering & Technology (CUET), Jan 2023
     year: 2023
   - title: Participant
     detail: IUPC, Bangladesh Army International University of Science and Technology (BAIUST)
     year: null
+  - title: Participant
+    detail: NASA Space Apps Challenge 2025
+    year: 2025
+  - title: Founding President
+    detail: CCN-UST Computer Club -- Led a team of 8 members and organized technical workshops
+    year: null
+  - title: 3rd Runner-up
+    detail: AUAP English Debate Competition, Philippines
+    year: null
+  - title: Problem Setter & Judge
+    detail: MU CSE FEST 2026
+    year: 2026
