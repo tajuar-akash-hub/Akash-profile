@@ -49,6 +49,12 @@ for k,v in profile["links"].items(): A.append(f"- {k.capitalize()}: {v}")
 (OUT/"applicant-profile.md").write_text("\n".join(A)+"\n")
 # Resume LaTeX
 env = Environment(loader=FileSystemLoader(ROOT/"templates"), trim_blocks=True, lstrip_blocks=True)
+def tex(s):
+    s = str(s)
+    for a, b in [("\\", r"\textbackslash{}"), ("&", r"\&"), ("%", r"\%"), ("$", r"\$"), ("#", r"\#"), ("_", r"\_"), ("~", r"\textasciitilde{}"), ("^", r"\textasciicircum{}")]:
+        s = s.replace(a, b)
+    return s
+env.filters["tex"] = tex
 tex = env.get_template("resume.tex.j2").render(**bundle)
 (OUT/"resume.tex").write_text(tex)
 print("Generated:", ", ".join(sorted(p.name for p in OUT.iterdir())))
