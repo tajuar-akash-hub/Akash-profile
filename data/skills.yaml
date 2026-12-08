@@ -1,6 +1,6 @@
-# SOURCE OF TRUTH - add ONE line here when you learn a new skill.
-# The build then updates your resume, portfolio data and LinkedIn pack.
-# Categories mirror resume_updated.pdf (Dec 2026).
+# SOURCE OF TRUTH - categories and items exactly as they appear on the resume.
+# Add ONE line here when you learn a new skill; the build updates resume,
+# portfolio data and the LinkedIn pack from this file.
 categories:
   Programming:
     - C
@@ -19,23 +19,22 @@ categories:
     - K-Means
     - PCA
     - Ensemble Learning
-    - scikit-learn
   Deep Learning:
     - ANN
     - CNN
-    - RNN / LSTM / GRU
+    - RNN
+    - LSTM
+    - GRU
     - Transformers
     - Transfer Learning
-    - TensorFlow / Keras
+  Frameworks/Libraries:
+    - Scikit-learn
+    - TensorFlow
+    - Keras
     - PyTorch
-  NLP & GenAI:
+    - Pandas
+    - NumPy
     - NLP
-    - LangChain
-    - RAG
-    - FAISS / pgvector
-    - BanglaBERT / XLM-R
-    - Hugging Face
-    - Pandas / NumPy
   Web Technologies:
     - FastAPI
     - Django
@@ -47,5 +46,3 @@ categories:
     - MLflow
     - CI/CD
     - AWS
-    - Celery / Redis
-    - PostgreSQL
